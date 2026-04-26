@@ -1,0 +1,152 @@
+## ============================================================================
+## .NET / C# gitignore
+## ============================================================================
+
+# ── Build results ────────────────────────────────────────────────────────────
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Oo]ut/
+
+# ── MSBuild ──────────────────────────────────────────────────────────────────
+*.VisualStudioVersion
+[Dd]ebugPublic/
+[Rr]eleases/
+*.sdl
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Mm]ono.csproj
+*.sln.ide/
+
+# ── NuGet ────────────────────────────────────────────────────────────────────
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+*.snupkg
+**/nuget.exe
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+# ── Visual Studio / Rider / VS Code ─────────────────────────────────────────
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.rsuser
+*.sln.ide/
+.idea/
+*.DotSettings.user
+
+# ── User-specific files ─────────────────────────────────────────────────────
+*.suo
+*.user
+*.sln.docstates
+*.csproj.user
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+*.pubxml
+!**/PublishProfiles/*.pubxml
+
+# ── Test results & coverage ──────────────────────────────────────────────────
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+lcov.info
+TestResults/
+coveragereport/
+
+# ── dotCover / NCrunch / JustCode / JustMock ─────────────────────────────────
+*.dotCover
+*.ncrunch*
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+*.jmconfig
+
+# ── Code analysis & StyleCop ────────────────────────────────────────────────
+StyleCopReport.xml
+*.CodeAnalysisLog.xml
+
+# ── Publish / deploy output ──────────────────────────────────────────────────
+*.Publish.xml
+PublishScripts/
+publish/
+[Aa]rtifacts/
+
+# ── ASP.NET / Razor / Blazor ────────────────────────────────────────────────
+ScaffoldingReadMe.txt
+project.razor.json
+**/wwwroot/lib/
+
+# ── Entity Framework ────────────────────────────────────────────────────────
+*.mdf
+*.ldf
+*.ndf
+
+# ── Windows & macOS system files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# ── Environment & secrets ───────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# ── Node / front-end (if applicable) ────────────────────────────────────────
+node_modules/
+dist/
+build/
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Misc tooling ─────────────────────────────────────────────────────────────
+*.DotSettings
+*.cache
+*.pidb
+*.pdb
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.ipdb
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+BenchmarkDotNet.Artifacts/

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/McpDemo.ClientHarness/McpDemo.ClientHarness.csproj" />
+    <Project Path="src/McpDemo.Integrations/McpDemo.Integrations.csproj" />
+    <Project Path="src/McpDemo.Server/McpDemo.Server.csproj" />
+    <Project Path="src/McpDemo.Shared/McpDemo.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/McpDemo.IntegrationTests/McpDemo.IntegrationTests.csproj" />
+    <Project Path="tests/McpDemo.Server.Tests/McpDemo.Server.Tests.csproj" />
+  </Folder>
+</Solution>

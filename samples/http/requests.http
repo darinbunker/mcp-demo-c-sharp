@@ -1,0 +1,50 @@
+### Initialize
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "initialize",
+  "params": {
+    "protocolVersion": "2024-11-05",
+    "capabilities": {},
+    "clientInfo": {
+      "name": "manual-http-test",
+      "version": "1.0.0"
+    }
+  }
+}
+
+### List Tools
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "tools/list",
+  "params": {}
+}
+
+### List Resources
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "resources/list",
+  "params": {}
+}
+
+### Ping
+POST http://localhost:3001/mcp
+Content-Type: application/json
+
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "ping",
+  "params": {}
+}

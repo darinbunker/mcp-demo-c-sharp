@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "mcp-demo-http": {
+      "command": "curl",
+      "args": [
+        "-X",
+        "POST",
+        "http://localhost:3001/mcp",
+        "-H",
+        "Content-Type: application/json"
+      ]
+    },
+    "mcp-demo-stdio": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "src/McpDemo.Server",
+        "--",
+        "--stdio"
+      ]
+    }
+  }
+}
